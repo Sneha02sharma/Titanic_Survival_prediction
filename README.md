@@ -65,8 +65,7 @@ The dataset (`Titanic-Dataset.csv`) contains 891 passenger records with 12 colum
    jupyter notebook Titanic_Survival_prediction.ipynb
    ```
 
-> Note: Make sure `Titanic-Dataset.csv` is in the same folder as the notebook, and that the file path in the notebook points to it (e.g. `pd.read_csv("Titanic-Dataset.csv")`) rather than a local machine path.
-
+> Note: This notebook currently loads the dataset from a local path (C:\Users\Dell\Downloads\Titanic-Dataset.csv). To run it yourself, download Titanic-Dataset.csv from this repo and update that path in the notebook to match where you've saved it on your machine.
 ## Acknowledgements
 
 Dataset sourced from the classic [Titanic - Machine Learning from Disaster](https://www.kaggle.com/c/titanic) competition on Kaggle.
